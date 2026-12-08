@@ -24,6 +24,14 @@ The firmware includes a basic arithmetic mode and equation-solving modes for lin
 
 The exact MCU model and electrical wiring should be confirmed from the Proteus project before hardware deployment.
 
+## Circuit Diagram
+
+The repository includes the Proteus schematic for the calculator's ATmega32, LCD, and 4×4 keypad arrangement.
+
+![Proteus schematic of the AVR calculator with an ATmega32, character LCD, and 4×4 matrix keypad](image.png)
+
+Use the current source and [hardware notes](docs/HARDWARE_AND_FIRMWARE.md) as the reference when checking pin assignments or reproducing the circuit.
+
 ## Repository Contents
 
 | File | Purpose |
