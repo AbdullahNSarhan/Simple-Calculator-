@@ -1,0 +1,27 @@
+# Editor / IDE files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# AVR build intermediates
+*.o
+*.elf
+*.map
+*.lst
+*.d
+*.cof
+Debug/
+Release/
+
+# Proteus and temporary files
+*.log
+*.tmp
+*.bak
+*.dbk
+*.orig
+
+# OS files
+.DS_Store
+Thumbs.db
